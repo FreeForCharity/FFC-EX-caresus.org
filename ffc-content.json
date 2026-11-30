@@ -1,0 +1,30 @@
+{
+  "domain": "caresus.org",
+  "charityName": "Collaborative Advocacy and Recreation for Exceptional Students",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "Other / another registrar",
+  "requesterGitHubUsername": "clarkemoyer",
+  "technicalPocGitHubUsername": "billgmerryman",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "collaborativeadvocates.info@gmail.com",
+    "phone": "8505837716",
+    "address": "Greencove Springs, FL",
+    "ein": "43-3015846",
+    "irsStatus": "Not yet / pending (pre-501(c)(3))",
+    "guideStarProfileUrl": "",
+    "guideStarDirectProfileUrl": "",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/profile.php?id=61596730683719",
+      "linkedin: https://www.linkedin.com/company/collaborative-advocacy-recreation-for-exceptional-students/"
+    ],
+    "mission": "Educational advocacy, peer support, and scholarships for children with unique abilities, special education needs, or developmental disabilities.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-11-30T03:01:38.1434450Z",
+  "pendingFields": ["donationUrl", "volunteerUrl", "guidestar", "team"],
+  "pendingRendered": true
+}
