@@ -17,6 +17,10 @@ jest.mock('@/data/team', () => ({
   team: [{ name: 'Sample Member', role: 'Volunteer' }],
   configuredTeam: [],
 }))
+// These cases are about the supporting organization's Programs block; the
+// charity's own programs (src/data/programs.ts) are covered by
+// Charity-Programs.test.tsx, so they are emptied here.
+jest.mock('@/data/programs', () => ({ programs: [], configuredPrograms: [] }))
 
 import { siteConfig } from '@/lib/site.config'
 import Header from '@/components/header'

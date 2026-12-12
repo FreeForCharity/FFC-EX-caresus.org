@@ -1,12 +1,12 @@
 {
   "schemaVersion": "ffc.site-profile.v1",
   "siteId": "https://freeforcharity.github.io",
-  "siteName": "Free For Charity",
+  "siteName": "Collaborative Advocacy and Recreation for Exceptional Students",
   "canonicalUrl": "https://freeforcharity.github.io",
   "organization": {
-    "name": "Free For Charity",
-    "ein": "46-2471893",
-    "nonprofitStatus": "https://schema.org/Nonprofit501c3"
+    "name": "Collaborative Advocacy and Recreation for Exceptional Students",
+    "ein": "43-3015846",
+    "nonprofitStatus": null
   },
   "supportedBy": {
     "name": "Free For Charity",
@@ -18,7 +18,7 @@
     "branch": "main"
   },
   "contacts": {
-    "primaryEmail": "clarkemoyer@freeforcharity.org",
+    "primaryEmail": "collaborativeadvocates.info@gmail.com",
     "vulnerabilityDisclosureUrl": "https://freeforcharity.github.io/vulnerability-disclosure-policy"
   },
   "profileEndpoints": {
