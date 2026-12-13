@@ -253,16 +253,17 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'Collaborative Advocacy and Recreation for Exceptional Students',
-  tagline: 'Nonprofit Organization',
+  tagline:
+    'Helping Florida students and families through educational advocacy and inclusive recreation.',
   mission:
     'Educational advocacy, peer support, and scholarships for children with unique abilities, special education needs, or developmental disabilities.',
   // Empty = a charity's Donate / Volunteer sections email contactEmail instead.
-  donationUrl: '',
+  donationUrl: 'https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-30076',
   volunteerUrl: '',
   description:
-    'Educational advocacy, peer support, and scholarships for children with unique abilities, special education needs, or developmental disabilities.',
+    'CARES works with Florida families to help exceptional students speak up about what they need at school. We also work to expand opportunities for students to play and take part in community activities.',
   shortDescription:
-    'Educational advocacy, peer support, and scholarships for children with unique abilities, special education needs, or developmental disabilities.',
+    'Educational advocacy and inclusive recreation for exceptional students and their families in Florida.',
   // Bare origin only (drift-check enforced). The template deploys to the
   // GitHub Pages default URL; the /FFC-IN-FFC_Single_Page_Template subpath
   // comes from NEXT_PUBLIC_BASE_PATH, which siteUrl() folds in at build time.
@@ -271,10 +272,12 @@ export const siteConfig: SiteConfig = {
   twitterHandle: '',
   contactEmail: 'collaborativeadvocates.info@gmail.com',
   keywords: [
-    'nonprofit',
-    'charity',
-    'donate',
-    'volunteer',
+    'special education advocacy in Northeast Florida',
+    'IEP meeting preparation for parents',
+    'exceptional student education (ESE) support in Clay County',
+    'inclusive recreation for students with disabilities',
+    'inclusive youth activities in Green Cove Springs',
+    'peer support for parents of children with disabilities',
     'Collaborative Advocacy and Recreation for Exceptional Students',
   ],
   themeColor: '#ffffff',
@@ -287,6 +290,8 @@ export const siteConfig: SiteConfig = {
     },
   ],
   ein: '43-3015846',
+  foundingDate: '2026',
+  alternateNames: ['CARES', 'Collaborative Advocacy'],
   phone: { display: '8505837716', tel: '8505837716' },
   addresses: [
     {
@@ -324,7 +329,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl', 'guidestar', 'team'],
+  pending: ['volunteerUrl'],
 }
 
 /**

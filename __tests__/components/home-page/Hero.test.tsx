@@ -1,3 +1,7 @@
+// The charity's own programs (src/data/programs.ts) are covered by
+// Charity-Programs.test.tsx; these cases are about the supporter's block.
+jest.mock('@/data/programs', () => ({ programs: [], configuredPrograms: [] }))
+
 import React from 'react'
 import { render, screen } from '@testing-library/react'
 import Hero from '../../../src/components/home-page/Hero'
