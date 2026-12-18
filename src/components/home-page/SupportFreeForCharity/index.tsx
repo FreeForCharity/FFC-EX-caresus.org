@@ -77,8 +77,8 @@ const Index = () => {
           <div className="w-full lg:w-[50%] flex flex-col items-center gap-[16px]">
             <div className="w-full max-w-[500px] rounded-lg border border-gray-300 bg-gray-50 p-4 text-base leading-relaxed text-gray-800 lato-font">
               <p className="font-semibold">
-                A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED
-                FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE.
+                A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED FROM
+                THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE.
                 REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE.
               </p>
               <p className="mt-2">
