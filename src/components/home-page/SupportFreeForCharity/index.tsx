@@ -75,6 +75,22 @@ const Index = () => {
 
           {/* Right side: the supporter's embedded Zeffy form, or a Donate link */}
           <div className="w-full lg:w-[50%] flex flex-col items-center gap-[16px]">
+            <div className="w-full max-w-[500px] rounded-lg border border-gray-300 bg-gray-50 p-4 text-base leading-relaxed text-gray-800 lato-font">
+              <p className="font-semibold">
+                A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED
+                FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE.
+                REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE.
+              </p>
+              <p className="mt-2">
+                <a href="tel:+18004357352" className="underline">
+                  1-800-HELP-FLA (435-7352)
+                </a>{' '}
+                |{' '}
+                <a href="https://www.fdacs.gov/" className="underline">
+                  FDACS.gov
+                </a>
+              </p>
+            </div>
             {embedUrl ? (
               <div
                 className="relative w-full max-w-[500px] h-[600px] bg-white rounded-lg shadow-lg overflow-hidden"
