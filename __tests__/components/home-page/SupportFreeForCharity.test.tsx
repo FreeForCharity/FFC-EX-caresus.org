@@ -57,6 +57,34 @@ describe('SupportFreeForCharity', () => {
     expect(link).toHaveAttribute('target', '_blank')
   })
 
+  it('shows the complete Florida disclosure and both FDACS links immediately before Donate', () => {
+    const donationUrl = 'https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-30076'
+    asCharitySite({
+      name: 'Collaborative Advocacy and Recreation for Exceptional Students',
+      donationUrl,
+    })
+    render(<Support />)
+
+    const disclosure = screen.getByText(
+      'A COPY OF THE OFFICIAL REGISTRATION AND FINANCIAL INFORMATION MAY BE OBTAINED ' +
+        'FROM THE DIVISION OF CONSUMER SERVICES BY CALLING TOLL-FREE WITHIN THE STATE. ' +
+        'REGISTRATION DOES NOT IMPLY ENDORSEMENT, APPROVAL, OR RECOMMENDATION BY THE STATE.'
+    )
+    const phone = screen.getByRole('link', { name: '1-800-HELP-FLA (435-7352)' })
+    const website = screen.getByRole('link', { name: 'FDACS.gov' })
+    const donate = screen.getByRole('link', { name: `Donate to ${siteConfig.name}` })
+
+    expect(disclosure).toBeVisible()
+    expect(phone).toBeVisible()
+    expect(website).toBeVisible()
+    expect(phone).toHaveAttribute('href', 'tel:+18004357352')
+    expect(website).toHaveAttribute('href', 'https://www.fdacs.gov/')
+    expect(donate).toHaveAttribute('href', donationUrl)
+    expect(donate.previousElementSibling).toContainElement(disclosure)
+    expect(donate.previousElementSibling).toContainElement(phone)
+    expect(donate.previousElementSibling).toContainElement(website)
+  })
+
   it('opens an external donation page in a new tab whatever the scheme casing', () => {
     asCharitySite({ donationUrl: 'HTTPS://www.zeffy.com/en-US/donation-form/riverbend-test' })
     render(<Support />)
