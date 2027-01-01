@@ -1,8 +1,8 @@
 {
   "schemaVersion": "ffc.site-profile.v1",
-  "siteId": "https://freeforcharity.github.io",
+  "siteId": "https://caresus.org",
   "siteName": "Collaborative Advocacy and Recreation for Exceptional Students",
-  "canonicalUrl": "https://freeforcharity.github.io",
+  "canonicalUrl": "https://caresus.org",
   "organization": {
     "name": "Collaborative Advocacy and Recreation for Exceptional Students",
     "ein": "43-3015846",
@@ -19,13 +19,13 @@
   },
   "contacts": {
     "primaryEmail": "collaborativeadvocates.info@gmail.com",
-    "vulnerabilityDisclosureUrl": "https://freeforcharity.github.io/vulnerability-disclosure-policy"
+    "vulnerabilityDisclosureUrl": "https://caresus.org/vulnerability-disclosure-policy"
   },
   "profileEndpoints": {
-    "siteProfile": "https://freeforcharity.github.io/site-profile.json",
-    "securityTxt": "https://freeforcharity.github.io/security.txt",
-    "sitemap": "https://freeforcharity.github.io/sitemap.xml",
-    "robots": "https://freeforcharity.github.io/robots.txt"
+    "siteProfile": "https://caresus.org/site-profile.json",
+    "securityTxt": "https://caresus.org/security.txt",
+    "sitemap": "https://caresus.org/sitemap.xml",
+    "robots": "https://caresus.org/robots.txt"
   },
   "trust": {
     "generatedBy": "Free For Charity template factory",
