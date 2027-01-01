@@ -292,12 +292,12 @@ export const siteConfig: SiteConfig = {
   ein: '43-3015846',
   foundingDate: '2026',
   alternateNames: ['CARES', 'Collaborative Advocacy'],
-  phone: { display: '8505837716', tel: '8505837716' },
+  phone: { display: '(850) 583-7716', tel: '+18505837716' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['Greencove Springs, FL'],
-      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Greencove%20Springs%2C%20FL',
+      lines: ['Green Cove Springs, FL'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Green%20Cove%20Springs%2C%20FL',
     },
   ],
   guidestar: {
@@ -328,8 +328,9 @@ export const siteConfig: SiteConfig = {
   },
 
   // Footer-standard fields still awaiting the charity; each renders a visible
-  // 'awaiting information' placeholder until it is filled in.
-  pending: ['volunteerUrl'],
+  // 'awaiting information' placeholder until it is filled in. Volunteering
+  // works by email until the charity's own form is linked in volunteerUrl.
+  pending: [],
 }
 
 /**
