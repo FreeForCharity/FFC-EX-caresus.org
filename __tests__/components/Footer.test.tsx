@@ -15,9 +15,24 @@ describe('Footer component', () => {
     expect(footer).toBeInTheDocument()
   })
 
-  it('should display Endorsements section', () => {
-    render(<Footer />)
+  it('heads the first column "Endorsements" only when there is one to show', () => {
+    asCharitySite({
+      guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: 'https://app.candid.org/x' },
+    })
+    const { unmount } = render(<Footer />)
     expect(screen.getByText('Endorsements')).toBeInTheDocument()
+    expect(screen.queryByText('Our Organization')).toBeNull()
+    unmount()
+
+    asCharitySite({
+      guidestar: { sealUrl: '', profileUrl: '', directProfileUrl: '' },
+      taxStatusLabel: '',
+    })
+    render(<Footer />)
+    expect(screen.queryByText('Endorsements')).toBeNull()
+    expect(screen.getByText('Our Organization')).toBeInTheDocument()
+    expect(screen.getByText(siteConfig.mission)).toBeInTheDocument()
+    restoreSiteConfig()
   })
 
   it('should display Quick Links section', () => {
