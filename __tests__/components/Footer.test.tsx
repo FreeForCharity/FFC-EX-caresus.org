@@ -9,6 +9,8 @@ import { asCharitySite, restoreSiteConfig } from '../helpers/site-identity'
 expect.extend(toHaveNoViolations)
 
 describe('Footer component', () => {
+  afterEach(restoreSiteConfig)
+
   it('should render the footer', () => {
     render(<Footer />)
     const footer = screen.getByRole('contentinfo')
@@ -32,7 +34,6 @@ describe('Footer component', () => {
     expect(screen.queryByText('Endorsements')).toBeNull()
     expect(screen.getByText('Our Organization')).toBeInTheDocument()
     expect(screen.getByText(siteConfig.mission)).toBeInTheDocument()
-    restoreSiteConfig()
   })
 
   it('should display Quick Links section', () => {

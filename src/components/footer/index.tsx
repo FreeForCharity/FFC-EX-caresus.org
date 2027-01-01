@@ -43,9 +43,9 @@ const Footer: React.FC = () => {
   const guidestarProfileUrl = siteConfig.guidestar.profileUrl.trim()
   const guidestarSealUrl = siteConfig.guidestar.sealUrl.trim()
   const guidestarDirectUrl = siteConfig.guidestar.directProfileUrl.trim()
-  // Anything that endorses the charity (a Candid seal or profile, its IRS
-  // record). With none yet, the column is about the organization instead of
-  // an "Endorsements" heading with no endorsement under it.
+  // Anything shown under "Endorsements": a Candid seal or profile, the labelled
+  // slot for a pending profile, or the IRS record. With none of them, the
+  // column is about the organization instead of a heading with nothing under it.
   const hasEndorsement = Boolean(
     (guidestarProfileUrl && guidestarSealUrl) ||
     guidestarDirectUrl ||
